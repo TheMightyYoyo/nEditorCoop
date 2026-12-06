@@ -62,3 +62,4 @@ A real-time multiplayer co-op building mod for **nEditor (OMSI 2)** powered by M
 ## Bug Reports & Feedback
 
 If you run into any bugs, crashes, or sync issues, please open a ticket on the **[Issues](../../issues)** page and attach your `nEditor\MelonLoader\Latest.log` file so we can reproduce and fix the problem.
+> **Privacy Note:** While the mod automatically masks IP addresses and join codes in its own log entries, please check the top of `Latest.log` for personal Windows paths before uploading it publicly.
