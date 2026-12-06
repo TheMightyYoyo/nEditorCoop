@@ -24,6 +24,7 @@ A real-time multiplayer co-op building mod for **nEditor (OMSI 2)** powered by M
   - **Custom Shapes, Crossings & Traffic Rules:** Full custom shape editing, crossing paths, traffic light timelines, speed limits, priorities, traffic densities, and `"SAVE CROSSING TO OMSI"`.
   - **Session Sync:** Synchronized **Undo / Redo**, **Save for All**, **Reload Map from OMSI**, and **Export to OMSI 2**.
 - **Built-in Auto-Updater:** Automatically checks for and downloads new releases in the background.
+- - **Player Limit:** No hard player cap (recommended **2–8 players** for optimal performance, depending on the host's PC and upload speed).
 
 ---
 
