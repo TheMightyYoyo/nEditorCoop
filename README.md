@@ -12,6 +12,7 @@ A real-time multiplayer co-op building mod for **nEditor (OMSI 2)** powered by M
   - Host a lobby in the Main Menu and share a single **`NCOOP-...` Session Code** (`Copy Code`).
   - Automatically handles router port forwarding (**UPnP / NAT-PMP**) with a built-in **Cloudflare Quick Tunnel** fallback (`trycloudflare.com`) for CGNAT / DS-Lite connections.
   - Join via Session Code or direct IP, with automatic duplicate-name protection.
+  - **Player Limit:** No hard player cap (recommended **2–8 players** for optimal performance, depending on the host's PC and upload speed).
 - **Main Menu Lobby (`F8` to toggle):**
   - Choose Map & Save together, verify required `.sco`, `.sli`, and tree assets across all players, and generate a categorized **`MissingAssets_<MapName>.txt`** report.
   - **Direct Map Transfer from Host:** Clients missing the selected map (or running an older version) can download the entire map folder straight from the host inside the lobby.
@@ -24,7 +25,6 @@ A real-time multiplayer co-op building mod for **nEditor (OMSI 2)** powered by M
   - **Custom Shapes, Crossings & Traffic Rules:** Full custom shape editing, crossing paths, traffic light timelines, speed limits, priorities, traffic densities, and `"SAVE CROSSING TO OMSI"`.
   - **Session Sync:** Synchronized **Undo / Redo**, **Save for All**, **Reload Map from OMSI**, and **Export to OMSI 2**.
 - **Built-in Auto-Updater:** Automatically checks for and downloads new releases in the background.
-- - **Player Limit:** No hard player cap (recommended **2–8 players** for optimal performance, depending on the host's PC and upload speed).
 
 ---
 
