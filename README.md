@@ -3,6 +3,7 @@
 A real-time multiplayer co-op building plugin for **nEditor (OMSI 2)** powered by MelonLoader, allowing simultaneous multi-user map editing.
 
 > **Disclaimer:** Unofficial community plugin (not affiliated with MB EduLab or Aerosoft). Requires a legitimate copy of **nEditor for OMSI 2**. Always back up your map folder before co-op sessions.
+
 > **Important Note:** Always create a backup of your map folder before building in a co-op session, as unexpected sync issues or bugs may still occur.
 
 ---
