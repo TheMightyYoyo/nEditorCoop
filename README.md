@@ -3,6 +3,8 @@
 A real-time multiplayer co-op building mod for **nEditor (OMSI 2)** powered by MelonLoader, allowing multiple map builders to create and edit the same map together simultaneously.
 
 > **Disclaimer:** This is an unofficial community mod and is not affiliated with MB EduLab or Aerosoft. Requires a legitimate copy of **nEditor for OMSI 2**.
+>
+> **Important Note:** Always create a backup of your map folder before building in a co-op session, as unexpected sync issues or bugs may still occur.
 
 ---
 
@@ -14,16 +16,16 @@ A real-time multiplayer co-op building mod for **nEditor (OMSI 2)** powered by M
   - Join via Session Code or direct IP, with automatic duplicate-name protection.
   - **Player Limit:** No hard player cap (recommended **2–8 players** for optimal performance, depending on the host's PC and upload speed).
 - **Main Menu Lobby (`F8` to toggle):**
-  - Choose Map & Save together, verify required `.sco`, `.sli`, and tree assets across all players, and generate a categorized **`MissingAssets_<MapName>.txt`** report.
-  - **Direct Map Transfer from Host:** Clients missing the selected map (or running an older version) can download the entire map folder straight from the host inside the lobby.
+  - Choose Map & Save together, verify matching `nEditor` versions across players, check required `.sco`, `.sli`, and tree assets (`MissingAssets_<MapName>.txt`), and display floating **3D `!` warning markers** in the editor where assets are missing locally.
+  - **Host-Controlled Map Transfer (with Anti-Piracy Protection):** The host can send custom/freeware map folders directly to clients in the lobby, while paid Steam DLC maps are automatically blocked from being shared.
 - **Live Co-op Presence & Team Tools:**
   - 3D player camera avatars with directional view arrows, floating name tags, live ping (`ms`), and one-click camera teleport (`TP`).
   - **3D Waypoint Pings (`F4` or `Alt + Middle Click`)**, **Selection Locking**, and an **Activity Feed** with click-to-teleport.
 - **Full Real-Time Editor Sync:**
   - **Objects, Trees & Splines:** Place, move, rotate, scale, replace, delete, split, cut, snap, and attach objects and splines with live 3D ghost previews.
   - **Terrain & Water:** Real-time terrain sculpting, live texture painting with automatic layer sync, live whole-tile height previews, tile smoothing, water editing, and tile creation/deletion.
-  - **Custom Shapes, Crossings & Traffic Rules:** Full custom shape editing, crossing paths, traffic light timelines, speed limits, priorities, traffic densities, and `"SAVE CROSSING TO OMSI"`.
-  - **Session Sync:** Synchronized **Undo / Redo**, **Save for All**, **Reload Map from OMSI**, and **Export to OMSI 2**.
+  - **Custom Shapes, Crossings & Traffic Rules:** Full custom shape editing and texture palette sync, crossing paths, traffic light timelines, speed limits, priorities, traffic densities, and `"SAVE CROSSING TO OMSI"`.
+  - **Safe Session Sync:** Synchronized **Undo / Redo**, **Save for All**, **Reload Map from OMSI**, and **Export to OMSI 2** (automatically waiting briefly if another player is actively dragging, sculpting, or painting).
 - **Built-in Auto-Updater:** Automatically checks for and downloads new releases in the background.
 
 ---
@@ -34,7 +36,7 @@ A real-time multiplayer co-op building mod for **nEditor (OMSI 2)** powered by M
    - Install the **Microsoft .NET 6.0 Desktop Runtime (x64)** if not already installed.
    - Install **[MelonLoader](https://github.com)** (`v0.7.4` or newer) onto your `nEditor.exe`.
 2. **Install nEditor Co-op Mod:**
-   - Download **`nEditorCoop_v0.32.0.zip`** from **[Releases](../../releases)**, extract it, and run **`Install_nEditorCoop.bat`** (or drop `nEditorCoop.dll` directly into `nEditor\Plugins\`).
+   - Download **`Install_nEditorCoop.bat`** and **`nEditorCoop.dll`** from **[Releases](../../releases)** into the same folder and run **`Install_nEditorCoop.bat`** (or drop `nEditorCoop.dll` directly into `nEditor\Plugins\`).
 3. **Add Windows Defender Exclusion (Recommended):**
    - Because MelonLoader injects DLLs (`winhttp.dll` and `nEditorCoop.dll`) into `nEditor.exe`, Windows Defender may falsely flag or quarantine them.
    - Open **Windows Security** -> **Virus & threat protection** -> **Manage settings** -> **Exclusions** -> **Add an exclusion** -> **Folder**, and select your entire `nEditor` installation folder.
