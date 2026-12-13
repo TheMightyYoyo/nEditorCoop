@@ -19,6 +19,8 @@ Your **nEditor folder** is the one that contains `nEditor.exe`.
 
 That's it. The mod updates itself; restart nEditor when it asks.
 
+> 🧪 **nEditor beta versions are untested:** so far the mod has only been run on the **stable** version of nEditor. Release candidates (such as `1.3.0-rc4`) have not been tested. If you are a beta tester and try one, please tell us how it went in an [Issue](https://github.com/TheMightyYoyo/nEditorCoop/issues).
+
 > 🧪 **Needs testing:** MelonLoader `0.7.4-ci.2684` has not been tested with this mod yet. The zip above uses `2683`, which works. If you try `2684`, tell us how it went in an [Issue](https://github.com/TheMightyYoyo/nEditorCoop/issues).
 
 <details>
