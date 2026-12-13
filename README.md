@@ -20,7 +20,7 @@ A real-time multiplayer co-op building plugin for **nEditor (OMSI 2)** powered b
 
 ## Installation
 
-1. **Prerequisites:** Install Microsoft .NET 6.0 Desktop Runtime (x64) and **[MelonLoader](https://github.com)** (`v0.7.4` or newer) onto `nEditor.exe`.
+1. **Prerequisites:** Install Microsoft .NET 6.0 Desktop Runtime (x64) and **[MelonLoader](https://github.com/LavaGang/MelonLoader)** nightly build `0.7.4-ci.2683` (turn on nightly builds in the installer, as the normal `0.7.3` release may not work with nEditor; if `2683` is no longer listed, pick the closest build, such as `0.7.4-ci.2684`, which is untested) onto `nEditor.exe`.
 2. **Plugin Setup:** Download `Install_nEditorCoop.bat` and `nEditorCoop.dll` from **[Releases](../../releases)** and run the batch file (or place the DLL into `nEditor\Plugins\`).
 3. **Windows Defender Exclusion:** Add your entire `nEditor` installation folder to Windows Security exclusions to prevent MelonLoader DLL quarantine false positives.
 
