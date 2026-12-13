@@ -19,6 +19,8 @@ Your **nEditor folder** is the one that contains `nEditor.exe`.
 
 That's it. The mod updates itself; restart nEditor when it asks.
 
+> 🧪 **Needs testing:** MelonLoader `0.7.4-ci.2684` has not been tested with this mod yet. The zip above uses `2683`, which works. If you try `2684`, tell us how it went in an [Issue](https://github.com/TheMightyYoyo/nEditorCoop/issues).
+
 <details>
 <summary>Other ways to install</summary>
 
