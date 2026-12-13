@@ -76,7 +76,7 @@ Everyone should use the latest version. Recommended for 2–8 players.
 | `UnityEngine.CoreModule` errors, or files still missing after 5 minutes | Delete the `MelonLoader` folder, `winhttp.dll` and `version.dll` from your nEditor folder, then do step 2 again. |
 | MelonLoader installer says `rate limit exceeded` | Skip the installer and use the zip from step 2. |
 | Files disappear, or MelonLoader doesn't start | Your antivirus may be blocking it. Add your nEditor folder to Windows Security exclusions. |
-| `OMSI folder not found` | Close nEditor, open `nEditor\UserData\MelonPreferences.cfg` in Notepad and set `OmsiPathOverride` to your OMSI 2 folder (the one with `Maps` inside), in single quotes: `OmsiPathOverride = 'C:\Program Files (x86)\Steam\steamapps\common\OMSI 2'` |
+| `OMSI folder not found` | Close nEditor, open `nEditor\UserData\MelonPreferences.cfg` in Notepad and set `OmsiPathOverride` to your OMSI 2 folder (the one with `Maps` inside). Keep the single quotes. Your path may be different, this is only an **example**: `OmsiPathOverride = 'C:\Program Files (x86)\Steam\steamapps\common\OMSI 2'` |
 
 **Still stuck?** Open an [Issue](https://github.com/TheMightyYoyo/nEditorCoop/issues) and attach `nEditor\MelonLoader\Latest.log`. IP addresses and join codes are hidden in it automatically, but check the top of the file for personal Windows folder names first.
 
